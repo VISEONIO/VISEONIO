@@ -1,10 +1,10 @@
 # VISEON
 
-**Semantic Intelligence** · Discover | Discuss | Transact
+**The Semantic Control Plane for AI** · Discover | Discuss | Transact
 
-*AI agents can't execute on canonical truth until you define it.*
+*Be understood. By everyone, and everything.*
 
-[VISEON](https://viseon.io) is a Semantic Control Plane (operating system for AI) for governing organisational meaning and evidence across enterprise systems, websites and AI interfaces. It serves as the **governed navigator** for enterprise AI, giving autonomous engines and LLMs the explicit pathways, guardrails and auditability required to discover, discuss and transact with precision.
+[VISEON](https://viseon.io) is the Semantic Control Plane for AI. In plain English: one official version of what you are, what you sell and how you work, certified by you. It governs organisational meaning and evidence across enterprise systems, websites and AI interfaces, so people and AI agents work from the same answer and can see where it came from. Access stays controlled by your own systems.
 
 This repository is the public reference for VISEON. The platform itself runs at [VISEON.IO](https://viseon.io), which is the canonical source for what VISEON is and does.
 Our ARD listing for the VISEON MCP capabilities and example questions can be found here [VISEON-MCP](https://viseon.io/.well-known/ard.json)
@@ -22,16 +22,16 @@ Every VISEON solution is governed, built around authoritative business meaning, 
 | Solution | What it does |
 |---|---|
 | [VISEON for Web](https://viseon.io/viseon-for-web/) | Makes your brand, organisation, products and services understandable to AI through a governed digital twin and knowledge graph, accessible to visitors through VISEON Ask and to AI agents through MCP. |
-| [VISEON for Enterprise](https://viseon.io/viseon-for-enterprise/) | Establishes a governed Semantic Control Plane connecting enterprise systems, business definitions and relationships, giving AI agents authoritative context through MCP without replacing existing access controls. |
+| [VISEON for Enterprise](https://viseon.io/viseon-for-enterprise/) | Brings the Semantic Control Plane inside the organisation, connecting enterprise systems, business definitions and relationships, and gives AI agents authoritative context through MCP without replacing existing access controls. |
 | [VISEON Catalog (vCat)](https://viseon.io/viseon-catalog/) | The authoritative catalog of an organisation's business meaning. Data stewards approve every definition, and AI agents read them through vCat MCP before they act, so every answer carries its governed definition and trust level. [VISEON Catalog for Qlik](https://viseon.io/viseon-catalog/viseon-catalog-for-qlik/) drafts descriptions for the master measures, dimensions and fields in Qlik apps for a steward to approve. |
 | [VISEON MCP Gateway](https://viseon.io/viseon-mcp-gateway/) | The single, controlled door between an organisation's AI assistants and its business systems. Every request carries the person's own Microsoft Entra ID sign-in, each role sees only the tools it has been granted, and every call is authorised again and written to a tamper-evident audit log. |
 | [VISEON Data Assurance](https://viseon.io/viseon-data-assurance/) | Proves your data can be trusted by people, auditors, regulators and AI. It scores every row, not a sample, inside your own environment against nine data quality dimensions drawn from DAMA-DMBOK and aligned to ISO/IEC 25012, and publishes the evidence to AI agents through MCP. |
 
 ## Discover, Discuss, Transact
 
-- **Discover.** VISEON audits what public and internal AI architectures can currently see, identifies critical context gaps, and registers verified, brand-aligned facts into a unified context layer.
-- **Discuss.** Evidenced facts registered into a canonical context Ask/MCP layer let AI agents give accurate, authoritative answers across every touchpoint: web discovery, internal knowledge retrieval, or agent-to-agent execution.
-- **Transact.** The registry is connected through MCP and transient feeds, such as live prices and stock through change data capture, so agents can discover, recommend and act on it.
+- **Discover.** VISEON audits what public and internal AI architectures can currently see, identifies critical context gaps, and publishes verified, brand-aligned facts, certified by you, in one catalog.
+- **Discuss.** Evidenced facts published in one canonical Ask/MCP layer let AI agents give accurate, authoritative answers across every touchpoint: web discovery, internal knowledge retrieval, or agent-to-agent execution.
+- **Transact.** The catalog is connected through MCP and transient feeds, such as live prices and stock through change data capture, so agents can discover, recommend and act on it.
 
 ## Semantic Entity Optimisation (SEO 3.0)
 
