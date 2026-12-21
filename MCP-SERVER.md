@@ -5,7 +5,7 @@ Remote server: **VISEON for Web**
 Endpoint: **https://viseon.io/mcp**  
 Transport: **Streamable HTTP over HTTPS**
 
-Connect an MCP client to query VISEON's public Schema.org knowledge graph: its organisation, products, services, people, FAQs, glossary terms and articles, with their relationships and source URLs. This public endpoint exposes knowledge retrieval tools. It does not provide access to private customer systems or perform enterprise transactions.
+VISEON is the Semantic Control Plane for AI. Connect an MCP client to query its public Schema.org knowledge graph: its organisation, products, services, people, FAQs, glossary terms and articles, with their relationships and source URLs. This public endpoint exposes knowledge retrieval tools. It does not provide access to private customer systems or perform enterprise transactions.
 
 ## Authentication and access
 
@@ -59,7 +59,7 @@ The [full graph JSON-LD download](https://viseon.io/wp-json/viseon/v1/graph) is 
 ## Example prompts and use cases
 
 - **Product discovery:** “Use VISEON to explain VISEON for Web, identify its related services and include the source URLs.”
-- **Compare offerings:** “Using VISEON's graph, compare VISEON for Web and VISEON for Enterprise. Base the comparison on the registered entities and cite their source pages.”
+- **Compare offerings:** “Using VISEON's graph, compare VISEON for Web and VISEON for Enterprise. Base the comparison on the published entities and cite their source pages.”
 - **Find the right product for a problem:** “Our AI has access to data but not to its meaning. Use VISEON to show which VISEON products address this, such as VISEON Catalog or VISEON MCP Gateway, and cite the source pages.”
 - **Understand terminology:** “Find VISEON's definition of Semantic Entity Optimisation and show the related concepts.”
 - **Source-backed research:** “Find article passages about knowledge graphs, quote the relevant wording and link to each passage.”
